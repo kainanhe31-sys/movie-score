@@ -1,0 +1,14 @@
+
+> cinepulse@0.1.0 start
+> prisma migrate deploy && node server.mjs
+
+Datasource "db": SQLite database "dev.db" at "file:./prisma/dev.db"
+
+1 migration found in prisma/migrations
+
+
+No pending migrations to apply.
+> CinePulse ready on http://0.0.0.0:3000
+[sync] scheduled with "0 */6 * * *"
+[sync] Synced 61 now playing movies for shanghai.
+[sync] Synced 61 now playing movies for shanghai.
